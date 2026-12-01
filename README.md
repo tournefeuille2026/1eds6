@@ -3,12 +3,11 @@ ajouter 'pdf' devant l'adresse github.com
 
 --> pdfgithub.com/tournefeuille2026/1eds6/fichier.pdf
 
-## Pour mardi 24/11
--Fiche wims automatismes  
--Fiche wims suites 
+## Pour mardi 1/12
+fiche wims suite
+exo 5 à 9 fiche polycopiée
 
-
-## Pour jeudi 19/11  
+# Pour jeudi 19/11  
 Lire le cours sur les suites paragraphes 1.2 (suites récurrentes)
 et 2 (variations des suites)
 Utiliser aussi le manuel chapitre 1 paragrahes 2 et 3 (pp19-20) et PP 22-25.
